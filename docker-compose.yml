@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  trivia-party:
+    build: .
+    container_name: trivia-party
+    ports:
+      - "6969:6969"
+    volumes:
+      - ./games:/app/games
+    restart: unless-stopped
+    environment:
+      - PORT=6969
+      - NODE_ENV=production

@@ -1,0 +1,227 @@
+[
+    {
+        "id": "ss-mm-200",
+        "category": "Math Magicians",
+        "value": 200,
+        "question": "What is 5 plus 5?",
+        "answer": "10",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1635372722656-389f87a941b7?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-mm-400",
+        "category": "Math Magicians",
+        "value": 400,
+        "question": "How many sides does a triangle have?",
+        "answer": "3",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1611099684196-805179247eb9?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-mm-600",
+        "category": "Math Magicians",
+        "value": 600,
+        "question": "If you have 10 apples and eat 3, how many are left?",
+        "answer": "7",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-mm-800",
+        "category": "Math Magicians",
+        "value": 800,
+        "question": "What is 10 times 10?",
+        "answer": "100",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-mm-1000",
+        "category": "Math Magicians",
+        "value": 1000,
+        "question": "Which shape has four equal sides?",
+        "answer": "Square",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1588636906473-c6b772183e9b?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-sb-200",
+        "category": "Spelling Bee",
+        "value": 200,
+        "question": "Spell the word for the place where you go to learn. (Hint: Starts with S)",
+        "answer": "SCHOOL",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-sb-400",
+        "category": "Spelling Bee",
+        "value": 400,
+        "question": "Spell the word for a trip you take for fun.",
+        "answer": "VACATION",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-sb-600",
+        "category": "Spelling Bee",
+        "value": 600,
+        "question": "Spell the name of the animal that meows.",
+        "answer": "CAT",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-sb-800",
+        "category": "Spelling Bee",
+        "value": 800,
+        "question": "Spell the word 'Friend'.",
+        "answer": "FRIEND",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-sb-1000",
+        "category": "Spelling Bee",
+        "value": 1000,
+        "question": "Spell the name of the river that starts with M-I-S-S...",
+        "answer": "MISSISSIPPI",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Mississippi_River_Map.png"
+    },
+    {
+        "id": "ss-geo-200",
+        "category": "Geography",
+        "value": 200,
+        "question": "Identify this country by its flag, which has 50 stars.",
+        "answer": "United States of America",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1508433957232-3107f5fd5995?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-geo-400",
+        "category": "Geography",
+        "value": 400,
+        "question": "This is the largest ocean on Earth.",
+        "answer": "Pacific Ocean",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1566378246598-5b11a0d486cc?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-geo-600",
+        "category": "Geography",
+        "value": 600,
+        "question": "A compass always points to this direction.",
+        "answer": "North",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-geo-800",
+        "category": "Geography",
+        "value": 800,
+        "question": "This continent is home to the South Pole and penguins.",
+        "answer": "Antarctica",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1516637090014-cb1ab7912b54?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-geo-1000",
+        "category": "Geography",
+        "value": 1000,
+        "question": "What is the capital city of the United States?",
+        "answer": "Washington D.C.",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1617581629397-a72507c3de9e?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-hh-200",
+        "category": "History Heroes",
+        "value": 200,
+        "question": "He was the very first President of the United States.",
+        "answer": "George Washington",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+    },
+    {
+        "id": "ss-hh-400",
+        "category": "History Heroes",
+        "value": 400,
+        "question": "This famous pilot was the first woman to fly solo across the Atlantic Ocean.",
+        "answer": "Amelia Earhart",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small.jpg"
+    },
+    {
+        "id": "ss-hh-600",
+        "category": "History Heroes",
+        "value": 600,
+        "question": "He gave a famous speech called 'I Have a Dream'.",
+        "answer": "Martin Luther King Jr.",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Martin_Luther_King%2C_Jr..jpg"
+    },
+    {
+        "id": "ss-hh-800",
+        "category": "History Heroes",
+        "value": 800,
+        "question": "Neil Armstrong was the first person to walk on this place.",
+        "answer": "The Moon",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1522030285927-a15e37d8cf1f?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-hh-1000",
+        "category": "History Heroes",
+        "value": 1000,
+        "question": "This President wore a tall black hat and ended slavery.",
+        "answer": "Abraham Lincoln",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+    },
+    {
+        "id": "ss-bw-200",
+        "category": "Book Worms",
+        "value": 200,
+        "question": "He wrote 'The Cat in the Hat' and 'Green Eggs and Ham'.",
+        "answer": "Dr. Seuss",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Dr_Seuss_1957.jpg"
+    },
+    {
+        "id": "ss-bw-400",
+        "category": "Book Worms",
+        "value": 400,
+        "question": "This very hungry insect ate through apples, pears, and plums.",
+        "answer": "The Very Hungry Caterpillar",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1535940348731-9e2773c33d8c?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-bw-600",
+        "category": "Book Worms",
+        "value": 600,
+        "question": "This boy discovers he is a wizard and goes to Hogwarts.",
+        "answer": "Harry Potter",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1598153346810-860daa0d6cac?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ss-bw-800",
+        "category": "Book Worms",
+        "value": 800,
+        "question": "In this book, a spider named Charlotte writes words in her web to save a pig.",
+        "answer": "Charlotte's Web",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/e/e2/CharlotteWeb.jpg"
+    },
+    {
+        "id": "ss-bw-1000",
+        "category": "Book Worms",
+        "value": 1000,
+        "question": "Greg Heffley is the main character in this 'Diary of a...'",
+        "answer": "Wimpy Kid",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/7/7e/Diary_of_a_Wimpy_Kid.jpg"
+    }
+]

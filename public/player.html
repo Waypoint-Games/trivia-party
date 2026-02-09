@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Trivia Party - Player View</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="player-body">
+    <div id="join-screen">
+        <h1>JOIN GAME</h1>
+        <form id="join-form">
+            <input type="text" id="player-name" placeholder="ENTER YOUR NAME" required>
+            <button type="submit" class="btn-join">JOIN</button>
+        </form>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <div id="status-text" class="status-text">WAITING FOR QUESTION...</div>
+        <button id="buzz-btn" class="buzz-button disabled" disabled>BUZZ</button>
+    </div>
+
+    <div id="lobby-waiting" class="hidden">
+        <div class="lobby-waiting">
+            <h2 class="pulse">WAITING FOR HOST TO START...</h2>
+            <div id="player-info-card" class="lobby-player-card">
+                <span id="display-name" class="name">PLAYER</span>
+            </div>
+            <p>The host will start the game soon!</p>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+        const socket = io();
+        const joinScreen = document.getElementById('join-screen');
+        const gameScreen = document.getElementById('game-screen');
+        const joinForm = document.getElementById('join-form');
+        const nameInput = document.getElementById('player-name');
+        const buzzBtn = document.getElementById('buzz-btn');
+        const statusText = document.getElementById('status-text');
+        const lobbyWaiting = document.getElementById('lobby-waiting');
+
+        let myName = '';
+
+        socket.on('init-game', ({ gameState }) => {
+            document.body.className = `player-body theme-${gameState.settings.theme}`;
+            if (myName) checkGameState(gameState);
+        });
+
+        socket.on('settings-updated', (settings) => {
+            document.body.className = `player-body theme-${settings.theme}`;
+        });
+
+        joinForm.onsubmit = (e) => {
+            e.preventDefault();
+            myName = nameInput.value;
+            socket.emit('join-player', myName);
+            document.getElementById('display-name').innerText = myName.toUpperCase();
+            joinScreen.classList.add('hidden');
+            checkGameState();
+        };
+
+        socket.on('game-started', (gameState) => {
+            checkGameState(gameState);
+        });
+
+        function checkGameState(gameState) {
+            // If they haven't joined yet, stay on join screen
+            if (!myName) return;
+
+            const isStarted = gameState ? gameState.gameStarted : false;
+
+            if (isStarted) {
+                lobbyWaiting.classList.add('hidden');
+                gameScreen.classList.remove('hidden');
+            } else {
+                lobbyWaiting.classList.remove('hidden');
+                gameScreen.classList.add('hidden');
+            }
+        }
+
+        socket.on('question-selected', (question) => {
+            statusText.innerText = "READY! BUZZ NOW!";
+            buzzBtn.classList.remove('disabled');
+            buzzBtn.disabled = false;
+        });
+
+        socket.on('player-buzzed', ({ id, name }) => {
+            buzzBtn.classList.add('disabled');
+            buzzBtn.disabled = true;
+            if (id === socket.id) {
+                statusText.innerText = "YOU BUZZED IN!";
+            } else {
+                statusText.innerText = `${name.toUpperCase()} BUZZED IN!`;
+            }
+        });
+
+        socket.on('timer-update', (timeLeft) => {
+            // Only show timer if I'm the one who buzzed
+            // Or maybe show for everyone? Let's show for everyone for excitement.
+            if (timeLeft > 0) {
+                statusText.innerText = `TIME REMAINING: ${timeLeft}s`;
+            } else {
+                statusText.innerText = "TIME'S UP!";
+            }
+        });
+
+        socket.on('game-reloaded', (gameState) => {
+            document.body.className = `player-body theme-${gameState.settings.theme}`;
+            statusText.innerText = "GAME RELOADED! WAITING...";
+            buzzBtn.classList.add('disabled');
+            buzzBtn.disabled = true;
+        });
+
+        socket.on('answer-resolved', ({ correct, gameState }) => {
+            if (correct) {
+                statusText.innerText = "QUESTION DONE. WAITING...";
+                buzzBtn.classList.add('disabled');
+                buzzBtn.disabled = true;
+            } else {
+                // If incorrect, others might still buzz? 
+                // Logic: Only Re-enable if I haven't buzzed? 
+                // Simple logic for now: wait for next question or host reset.
+                // But the requirement says "re-open buzzers for other players"
+                if (gameState.buzzedPlayerId === null) {
+                    statusText.innerText = "INCORRECT! BUZZ AGAIN?";
+                    buzzBtn.classList.remove('disabled');
+                    buzzBtn.disabled = false;
+                }
+            }
+        });
+
+        buzzBtn.onclick = () => {
+            if (!buzzBtn.disabled) {
+                socket.emit('buzz');
+            }
+        };
+
+        // Handle game reset
+        socket.on('game-reset', () => {
+            statusText.innerText = "GAME RESET. WAITING...";
+            buzzBtn.classList.add('disabled');
+            buzzBtn.disabled = true;
+        });
+    </script>
+</body>
+
+</html>

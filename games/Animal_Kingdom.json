@@ -1,0 +1,227 @@
+[
+    {
+        "id": "ak-ba-200",
+        "category": "Baby Animals",
+        "value": 200,
+        "question": "Often found playing with yarn, this baby feline is called a...",
+        "answer": "Kitten",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1561948955-570b270e7c36?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-ba-400",
+        "category": "Baby Animals",
+        "value": 400,
+        "question": "A baby dog is called a puppy, but a baby bear is called this.",
+        "answer": "Cub",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-ba-600",
+        "category": "Baby Animals",
+        "value": 600,
+        "question": "Often carried in its mother's pouch, a baby kangaroo is known by this name.",
+        "answer": "Joey",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/File:Baby_kangaroo_in_pouch.jpg"
+    },
+    {
+        "id": "ak-ba-800",
+        "category": "Baby Animals",
+        "value": 800,
+        "question": "Not just a human child, a baby goat is also known by this name.",
+        "answer": "Kid",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-ba-1000",
+        "category": "Baby Animals",
+        "value": 1000,
+        "question": "A baby sheep is a lamb, but a baby horse is called this.",
+        "answer": "Foal",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-us-200",
+        "category": "Under the Sea",
+        "value": 200,
+        "question": "Famous for finding his dad in a Pixar movie, this orange and white fish lives in anemones.",
+        "answer": "Clownfish",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg"
+    },
+    {
+        "id": "ak-us-400",
+        "category": "Under the Sea",
+        "value": 400,
+        "question": "This intelligent ocean creature is famous for having eight arms and three hearts.",
+        "answer": "Octopus",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1545671913-b89ac1b4ac10?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-us-600",
+        "category": "Under the Sea",
+        "value": 600,
+        "question": "It is the largest animal to have ever lived, bigger than any dinosaur.",
+        "answer": "Blue Whale",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1596434300655-e4e6ee440b62?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-us-800",
+        "category": "Under the Sea",
+        "value": 800,
+        "question": "This unique sea creature is the only species where the male carries the unborn babies.",
+        "answer": "Seahorse",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1533230678822-297eb0a0121a?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-us-1000",
+        "category": "Under the Sea",
+        "value": 1000,
+        "question": "Often mistaken for a plant, this living structure is made up of tiny polyps.",
+        "answer": "Coral Reef",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-jg-200",
+        "category": "Jungle Giants",
+        "value": 200,
+        "question": "This striped cat is the largest feline species in the world.",
+        "answer": "Tiger",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1505521377774-103a8cc5f703?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-jg-400",
+        "category": "Jungle Giants",
+        "value": 400,
+        "question": "Identify this large mammal, the heaviest land animal on Earth, known for its trunk.",
+        "answer": "African Elephant",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana).jpg"
+    },
+    {
+        "id": "ak-jg-600",
+        "category": "Jungle Giants",
+        "value": 600,
+        "question": "Known for its incredibly long neck, this animal can eat leaves from the tops of trees.",
+        "answer": "Giraffe",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1538127426967-75a6c73f6d5d?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-jg-800",
+        "category": "Jungle Giants",
+        "value": 800,
+        "question": "This powerful primate shares about 98% of its DNA with humans.",
+        "answer": "Gorilla",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-jg-1000",
+        "category": "Jungle Giants",
+        "value": 1000,
+        "question": "This slow-moving mammal spends most of its life hanging upside down in trees.",
+        "answer": "Sloth",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1508669232496-136bca590558?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-as-200",
+        "category": "Animal Sounds",
+        "value": 200,
+        "question": "Listen to the clip. Which 'King of the Jungle' is making this sound?",
+        "answer": "Lion",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=bJbtFhSKpgY"
+    },
+    {
+        "id": "ak-as-400",
+        "category": "Animal Sounds",
+        "value": 400,
+        "question": "Name the farm animal making this sound.",
+        "answer": "Cow",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=NzwM2F6zCFo"
+    },
+    {
+        "id": "ak-as-600",
+        "category": "Animal Sounds",
+        "value": 600,
+        "question": "Which large gray mammal makes this trumpeting sound?",
+        "answer": "Elephant",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=SNfD5-2nNbg"
+    },
+    {
+        "id": "ak-as-800",
+        "category": "Animal Sounds",
+        "value": 800,
+        "question": "Identify the marine mammal making these clicks and whistles.",
+        "answer": "Dolphin",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=p4vW1YJg4uU"
+    },
+    {
+        "id": "ak-as-1000",
+        "category": "Animal Sounds",
+        "value": 1000,
+        "question": "This haunting howl is used by the pack to communicate.",
+        "answer": "Wolf",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=M5V_2F8mX6o"
+    },
+    {
+        "id": "ak-bi-200",
+        "category": "Bugs & Insects",
+        "value": 200,
+        "question": "This insect makes honey and lives in a hive.",
+        "answer": "Bee",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1528696191184-6c63267f805d?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-bi-400",
+        "category": "Bugs & Insects",
+        "value": 400,
+        "question": "Before it becomes a beautiful butterfly, it crawls as this.",
+        "answer": "Caterpillar",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1504198266287-1659872e6590?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-bi-600",
+        "category": "Bugs & Insects",
+        "value": 600,
+        "question": "How many legs does a spider have?",
+        "answer": "8",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1518331393665-27a361093155?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-bi-800",
+        "category": "Bugs & Insects",
+        "value": 800,
+        "question": "This red beetle is famous for its black spots and is considered good luck.",
+        "answer": "Ladybug",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1456543786026-62040d9d45e4?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "ak-bi-1000",
+        "category": "Bugs & Insects",
+        "value": 1000,
+        "question": "These tiny insects are famous for being incredibly strong workers and living in colonies.",
+        "answer": "Ants",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1518133526189-9dd386a512d7?auto=format&fit=crop&q=80"
+    }
+]

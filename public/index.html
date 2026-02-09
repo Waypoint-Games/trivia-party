@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Party - Host View</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body class="host-body">
+    <header>
+        <h1>TRIVIA PARTY</h1>
+        <div class="header-right">
+            <div id="scoreboard" class="scoreboard">
+                <!-- Players will be listed here -->
+            </div>
+            <div class="header-actions">
+                <div id="header-controls" class="header-controls hidden">
+                    <button id="host-reset-btn" class="btn-header" title="Reset Board">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M23 4v6h-6"></path>
+                            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                        </svg>
+                    </button>
+                    <button id="host-end-btn" class="btn-header" title="End Game">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                            <polyline points="16 17 21 12 16 7"></polyline>
+                            <line x1="21" y1="12" x2="9" y2="12"></line>
+                        </svg>
+                    </button>
+                </div>
+                <div id="settings-trigger" class="settings-trigger" title="Settings">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" class="settings-icon">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path
+                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                        </path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="lobby-screen" class="lobby-screen">
+        <div class="lobby-header">
+            <div class="join-container">
+                <div id="qrcode" class="qrcode"></div>
+                <div class="join-text-wrapper">
+                    <div id="join-url" class="join-info">JOIN AT: <span>LOADING...</span></div>
+                    <p>Scan to join or enter the URL above</p>
+                </div>
+            </div>
+            <p>Wait for all players to join, then press START</p>
+        </div>
+
+        <div class="lobby-content">
+            <div class="lobby-players-section">
+                <h2>PLAYERS</h2>
+                <div id="lobby-players-grid" class="lobby-players-grid">
+                    <!-- Players join here -->
+                </div>
+            </div>
+            <div class="lobby-settings-section">
+                <h2>GAME SETUP</h2>
+                <div class="settings-group">
+                    <h3>SELECT TRIVIA PACK</h3>
+                    <select id="lobby-game-select">
+                        <!-- Games will be loaded here -->
+                    </select>
+                </div>
+                <!-- You can add more quick settings here -->
+            </div>
+        </div>
+
+        <button id="start-game-btn" class="btn btn-start">START GAME</button>
+    </main>
+
+    <main id="game-board" class="game-board hidden">
+        <!-- Categories and Values Grid -->
+    </main>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal hidden">
+        <div class="settings-modal-content">
+            <span id="close-settings" class="close-modal">&times;</span>
+            <h2 id="modal-category">GAME SETTINGS</h2>
+
+            <div class="settings-group">
+                <h3>SELECT GAME</h3>
+                <select id="game-select">
+                    <!-- Games will be loaded here -->
+                </select>
+            </div>
+
+            <div class="settings-group">
+                <h3>THEME</h3>
+                <select id="theme-select">
+                    <option value="classic">CLASSIC</option>
+                    <option value="nord">NORD</option>
+                    <option value="dracula">DRACULA</option>
+                </select>
+            </div>
+
+            <div class="settings-group">
+                <h3>BUZZER TIMER (SEC)</h3>
+                <input type="number" id="timer-input" value="10" min="1" max="60">
+            </div>
+
+            <hr>
+
+            <button id="reset-game-btn" class="btn btn-danger">RESET CURRENT GAME</button>
+        </div>
+    </div>
+
+    <!-- Question Modal -->
+    <div id="question-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="question-modal-category"></h2>
+            <p id="question-modal-value"></p>
+            <div id="question-modal-text"></div>
+            <div id="question-media-container" class="media-container hidden"></div>
+
+            <div id="countdown-wrapper" class="countdown-wrapper hidden">
+                <span id="timer-display">10</span>s
+            </div>
+
+            <div id="question-modal-answer" class="hidden"></div>
+
+            <div id="buzzer-status" class="buzzer-status">
+                Waiting for buzzer...
+            </div>
+
+            <div id="host-controls" class="host-controls hidden">
+                <button id="reveal-btn" class="btn reveal-btn">REVEAL ANSWER</button>
+                <div class="answer-evaluation">
+                    <button id="correct-btn" class="btn correct">CORRECT</button>
+                    <button id="incorrect-btn" class="btn incorrect">INCORRECT</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div id="game-over-modal" class="modal hidden">
+        <div class="modal-content celebration">
+            <h1 class="celebration-title">GAME OVER!</h1>
+            <div id="winner-display" class="winner-display">
+                <!-- Winner info will be injected here -->
+            </div>
+            <button id="restart-game-btn" class="btn btn-start">NEW GAME</button>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+        const socket = io();
+
+        // UI Elements
+        const gameBoard = document.getElementById('game-board');
+        const scoreboard = document.getElementById('scoreboard');
+
+        // Settings Modal Elements
+        const settingsModal = document.getElementById('settings-modal');
+        const settingsTrigger = document.getElementById('settings-trigger');
+        const closeSettings = document.getElementById('close-settings');
+        const gameSelect = document.getElementById('game-select');
+        const themeSelect = document.getElementById('theme-select');
+        const timerInput = document.getElementById('timer-input');
+        const resetBtn = document.getElementById('reset-game-btn');
+
+        // Question Modal Elements
+        const questionModal = document.getElementById('question-modal');
+        const qModalCategory = document.getElementById('question-modal-category');
+        const qModalValue = document.getElementById('question-modal-value');
+        const qModalText = document.getElementById('question-modal-text');
+        const qModalAnswer = document.getElementById('question-modal-answer');
+        const buzzerStatus = document.getElementById('buzzer-status');
+        const hostControls = document.getElementById('host-controls');
+        const revealBtn = document.getElementById('reveal-btn');
+        const countdownWrapper = document.getElementById('countdown-wrapper');
+        const timerDisplay = document.getElementById('timer-display');
+        const qMediaContainer = document.getElementById('question-media-container');
+
+        const gameOverModal = document.getElementById('game-over-modal');
+        const winnerDisplay = document.getElementById('winner-display');
+        const restartBtn = document.getElementById('restart-game-btn');
+
+        let allQuestions = [];
+
+        // Socket Events
+        socket.on('init-game', ({ gameState }) => {
+            allQuestions = gameState.questions;
+            updateAvailableGames(gameState.availableGames, gameState.currentGame);
+            applyGameState(gameState);
+
+            // Set Join URL and Generate QR Code
+            const joinUrl = 'https://triviaparty.derekarm.com/player.html';
+            document.querySelector('#join-url span').innerText = 'triviaparty.derekarm.com';
+
+            // Generate QR Code
+            const qrWrapper = document.getElementById('qrcode');
+            qrWrapper.innerHTML = '';
+            new QRCode(qrWrapper, {
+                text: joinUrl,
+                width: 150,
+                height: 150,
+                colorDark: "#000033",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        });
+
+        socket.on('game-started', (gameState) => {
+            applyGameState(gameState);
+        });
+
+        socket.on('settings-updated', (settings) => {
+            document.body.className = `host-body theme-${settings.theme}`;
+            themeSelect.value = settings.theme;
+            timerInput.value = settings.timerDuration;
+        });
+
+        socket.on('game-reloaded', (gameState) => {
+            allQuestions = gameState.questions;
+            updateAvailableGames(gameState.availableGames, gameState.currentGame);
+            applyGameState(gameState);
+            settingsModal.classList.add('hidden');
+        });
+
+        socket.on('update-players', (players) => {
+            updateScoreboard(players);
+            updateLobbyPlayers(players);
+        });
+
+        socket.on('question-selected', (question) => {
+            qModalCategory.innerText = question.category;
+            qModalValue.innerText = `$${question.value}`;
+            qModalText.innerText = question.question;
+            qModalAnswer.innerText = `ANSWER: ${question.answer}`;
+            qModalAnswer.classList.add('hidden');
+
+            // Handle Media
+            renderMedia(question);
+
+            revealBtn.classList.remove('hidden');
+            buzzerStatus.innerText = "WAITING FOR BUZZER...";
+            buzzerStatus.className = "buzzer-status";
+            countdownWrapper.classList.add('hidden');
+            hostControls.classList.add('hidden');
+            questionModal.classList.remove('hidden');
+        });
+
+        socket.on('player-buzzed', ({ name }) => {
+            buzzerStatus.innerText = `${name.toUpperCase()} BUZZED IN!`;
+            buzzerStatus.classList.add('active');
+            countdownWrapper.classList.remove('hidden');
+            hostControls.classList.remove('hidden');
+
+            // Pause or stop media when someone buzzes in
+            qMediaContainer.innerHTML = '';
+        });
+
+        socket.on('timer-update', (timeLeft) => {
+            timerDisplay.innerText = timeLeft;
+            if (timeLeft <= 0) {
+                buzzerStatus.innerText = "TIME'S UP!";
+                buzzerStatus.classList.remove('active');
+            }
+        });
+
+        socket.on('answer-resolved', ({ correct, gameState }) => {
+            if (correct) {
+                questionModal.classList.add('hidden');
+                qMediaContainer.innerHTML = ''; // Stop any playback
+                renderBoard(allQuestions, gameState);
+            } else {
+                buzzerStatus.innerText = "INCORRECT! WAITING FOR OTHERS...";
+                buzzerStatus.classList.remove('active');
+                hostControls.classList.add('hidden');
+                countdownWrapper.classList.add('hidden');
+            }
+            updateScoreboard(gameState.players);
+        });
+
+        socket.on('game-over', ({ players }) => {
+            questionModal.classList.add('hidden');
+            gameOverModal.classList.remove('hidden');
+
+            const sortedPlayers = Object.values(players).sort((a, b) => b.score - a.score);
+            const winner = sortedPlayers[0];
+
+            winnerDisplay.innerHTML = `
+                <div class="winner-name">${winner.name.toUpperCase()} WINS!</div>
+                <div class="winner-score">$${winner.score}</div>
+                <div class="standings">
+                    ${sortedPlayers.slice(1).map(p => `<div>${p.name}: $${p.score}</div>`).join('')}
+                </div>
+            `;
+        });
+
+        // Helper Functions
+        function applyGameState(gameState) {
+            document.body.className = `host-body theme-${gameState.settings.theme}`;
+            themeSelect.value = gameState.settings.theme;
+            timerInput.value = gameState.settings.timerDuration;
+
+            if (gameState.gameStarted) {
+                document.getElementById('lobby-screen').classList.add('hidden');
+                document.getElementById('game-board').classList.remove('hidden');
+                document.getElementById('header-controls').classList.remove('hidden');
+                renderBoard(allQuestions, gameState);
+            } else {
+                document.getElementById('lobby-screen').classList.remove('hidden');
+                document.getElementById('game-board').classList.add('hidden');
+                document.getElementById('header-controls').classList.add('hidden');
+                updateLobbyPlayers(gameState.players);
+            }
+
+            updateScoreboard(gameState.players);
+        }
+
+        function updateLobbyPlayers(players) {
+            const grid = document.getElementById('lobby-players-grid');
+            if (!grid) return;
+            grid.innerHTML = '';
+            Object.values(players).forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'lobby-player-card';
+                card.innerHTML = `<div class="name">${p.name.toUpperCase()}</div>`;
+                grid.appendChild(card);
+            });
+        }
+
+        function updateAvailableGames(games, current) {
+            const lobbySelect = document.getElementById('lobby-game-select');
+            gameSelect.innerHTML = '';
+            lobbySelect.innerHTML = '';
+            games.forEach(game => {
+                const opt = document.createElement('option');
+                opt.value = game;
+                opt.innerText = game.replace('.json', '').replace(/_/g, ' ');
+                if (game === current) opt.selected = true;
+
+                gameSelect.appendChild(opt.cloneNode(true));
+                lobbySelect.appendChild(opt);
+            });
+        }
+
+        function renderBoard(questions, gameState) {
+            gameBoard.innerHTML = '';
+            if (!questions || questions.length === 0) return;
+
+            const categories = [...new Set(questions.map(q => q.category))];
+            const values = [200, 400, 600, 800, 1000];
+
+            // Dynamically set grid columns based on category count
+            gameBoard.style.gridTemplateColumns = `repeat(${categories.length}, 1fr)`;
+
+            categories.forEach(cat => {
+                const header = document.createElement('div');
+                header.className = 'category-header';
+                header.innerText = cat.toUpperCase();
+                gameBoard.appendChild(header);
+            });
+
+            values.forEach(val => {
+                categories.forEach(cat => {
+                    const q = questions.find(q => q.category === cat && q.value === val);
+                    const cell = document.createElement('div');
+                    cell.className = 'question-cell';
+                    if (!q || gameState.boardStatus[q.id] === 'played') {
+                        cell.classList.add('disabled');
+                        cell.innerText = '';
+                    } else {
+                        cell.innerText = `$${val}`;
+                        cell.onclick = () => socket.emit('select-question', q.id);
+                    }
+                    gameBoard.appendChild(cell);
+                });
+            });
+        }
+
+        function updateScoreboard(players) {
+            scoreboard.innerHTML = '';
+            Object.values(players).forEach(p => {
+                const pDiv = document.createElement('div');
+                pDiv.className = 'player-score';
+                pDiv.innerHTML = `<span class="name">${p.name}</span><span class="score">$${p.score}</span>`;
+                scoreboard.appendChild(pDiv);
+            });
+        }
+
+        // Modal Controls
+        settingsTrigger.onclick = () => settingsModal.classList.remove('hidden');
+        closeSettings.onclick = () => settingsModal.classList.add('hidden');
+        window.onclick = (e) => {
+            if (e.target === settingsModal) settingsModal.classList.add('hidden');
+        };
+
+        // Settings Listeners
+        themeSelect.onchange = () => {
+            socket.emit('update-settings', { theme: themeSelect.value });
+        };
+        timerInput.onchange = () => {
+            socket.emit('update-settings', { timerDuration: parseInt(timerInput.value) });
+        };
+        gameSelect.onchange = () => {
+            socket.emit('load-game', gameSelect.value);
+        };
+        resetBtn.onclick = () => {
+            if (confirm("Reset current game? Scores and board will be cleared.")) {
+                socket.emit('reset-game');
+            }
+        };
+
+        // Lobby Controls
+        document.getElementById('start-game-btn').onclick = () => {
+            socket.emit('start-game');
+        };
+        document.getElementById('lobby-game-select').onchange = (e) => {
+            socket.emit('load-game', e.target.value);
+        };
+
+        // Host Game Controls
+        document.getElementById('host-reset-btn').onclick = () => {
+            if (confirm("Reset current board? Scores will stay, but all questions will be available again.")) {
+                socket.emit('reset-board'); // Need to handle this on server
+            }
+        };
+        document.getElementById('host-end-btn').onclick = () => {
+            if (confirm("End game and return to lobby?")) {
+                socket.emit('reset-game');
+            }
+        };
+
+        // Gameplay Controls
+        revealBtn.onclick = () => {
+            qModalAnswer.classList.toggle('hidden');
+            revealBtn.classList.add('hidden');
+        };
+        document.getElementById('correct-btn').onclick = () => socket.emit('evaluate-answer', true);
+        document.getElementById('incorrect-btn').onclick = () => socket.emit('evaluate-answer', false);
+
+        restartBtn.onclick = () => {
+            gameOverModal.classList.add('hidden');
+            socket.emit('reset-game');
+        };
+
+        function renderMedia(question) {
+            qMediaContainer.innerHTML = '';
+            qMediaContainer.classList.add('hidden');
+            qModalText.classList.remove('hidden');
+
+            if (!question.mediaType || !question.mediaUrl) return;
+
+            qMediaContainer.classList.remove('hidden');
+
+            // If it's an image, we might want to hide the text if the text is just a placeholder
+            // But usually we show both. 
+
+            switch (question.mediaType) {
+                case 'image':
+                    const img = document.createElement('img');
+                    img.src = question.mediaUrl;
+                    img.className = 'q-image';
+                    qMediaContainer.appendChild(img);
+                    break;
+                case 'video':
+                    const videoPath = getYoutubeEmbedUrl(question.mediaUrl);
+                    qMediaContainer.innerHTML = `<iframe class="q-video" src="${videoPath}" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+                    break;
+                case 'audio':
+                    const audio = document.createElement('audio');
+                    audio.src = question.mediaUrl;
+                    audio.controls = true;
+                    audio.className = 'q-audio';
+                    qMediaContainer.appendChild(audio);
+                    break;
+            }
+        }
+
+        function getYoutubeEmbedUrl(url) {
+            if (url.includes('youtube.com/embed/')) return url;
+            let videoId = '';
+            if (url.includes('youtu.be/')) {
+                videoId = url.split('youtu.be/')[1].split('?')[0];
+            } else if (url.includes('v=')) {
+                videoId = url.split('v=')[1].split('&')[0];
+            }
+            return videoId ? `https://www.youtube.com/embed/${videoId}?autoplay=1` : url;
+        }
+    </script>
+</body>
+
+</html>

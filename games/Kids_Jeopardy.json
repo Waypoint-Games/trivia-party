@@ -1,0 +1,212 @@
+[
+  {
+    "category": "Shapes",
+    "value": 200,
+    "question": "This shape looks like a ball or the sun. It has no corners.",
+    "answer": "Circle",
+    "id": "shapes-200"
+  },
+  {
+    "category": "Shapes",
+    "value": 400,
+    "question": "This shape has 3 sides and 3 corners. It looks like a slice of pizza.",
+    "answer": "Triangle",
+    "id": "shapes-400"
+  },
+  {
+    "category": "Shapes",
+    "value": 600,
+    "question": "This shape has 4 sides that are all the same length. It looks like a box.",
+    "answer": "Square",
+    "id": "shapes-600"
+  },
+  {
+    "category": "Shapes",
+    "value": 800,
+    "question": "This shape looks like a stretched out circle. It looks like an egg.",
+    "answer": "Oval",
+    "id": "shapes-800"
+  },
+  {
+    "category": "Shapes",
+    "value": 1000,
+    "question": "This shape is what we see in the sky at night. It has 5 points.",
+    "answer": "Star",
+    "id": "shapes-1000"
+  },
+  {
+    "category": "Cartoons",
+    "value": 200,
+    "question": "He is a mouse who wears red shorts and has big round ears.",
+    "answer": "Mickey Mouse",
+    "id": "cartoons-200"
+  },
+  {
+    "category": "Cartoons",
+    "value": 400,
+    "question": "These pups work together on a team. Their leader is Ryder.",
+    "answer": "Paw Patrol",
+    "id": "cartoons-400"
+  },
+  {
+    "category": "Cartoons",
+    "value": 600,
+    "question": "She is a Queen with ice powers who sings 'Let It Go'.",
+    "answer": "Elsa",
+    "id": "cartoons-600"
+  },
+  {
+    "category": "Cartoons",
+    "value": 800,
+    "question": "He is a yellow sponge who lives in a pineapple under the sea.",
+    "answer": "SpongeBob",
+    "id": "cartoons-800"
+  },
+  {
+    "category": "Cartoons",
+    "value": 1000,
+    "question": "This is a family of blue dogs. The dad is Bandit and the mom is Chilli.",
+    "answer": "Bluey",
+    "id": "cartoons-1000"
+  },
+  {
+    "category": "Opposites",
+    "value": 200,
+    "question": "What is the opposite of UP?",
+    "answer": "Down",
+    "id": "opposites-200"
+  },
+  {
+    "category": "Opposites",
+    "value": 400,
+    "question": "What is the opposite of HOT?",
+    "answer": "Cold",
+    "id": "opposites-400"
+  },
+  {
+    "category": "Opposites",
+    "value": 600,
+    "question": "What is the opposite of BIG?",
+    "answer": "Small (or Little)",
+    "id": "opposites-600"
+  },
+  {
+    "category": "Opposites",
+    "value": 800,
+    "question": "What is the opposite of FAST?",
+    "answer": "Slow",
+    "id": "opposites-800"
+  },
+  {
+    "category": "Opposites",
+    "value": 1000,
+    "question": "What is the opposite of DAY?",
+    "answer": "Night",
+    "id": "opposites-1000"
+  },
+  {
+    "category": "Counting",
+    "value": 200,
+    "question": "How many fingers do you have on ONE hand?",
+    "answer": "5",
+    "id": "counting-200"
+  },
+  {
+    "category": "Counting",
+    "value": 400,
+    "question": "How many wheels does a bicycle have?",
+    "answer": "2",
+    "id": "counting-400"
+  },
+  {
+    "category": "Counting",
+    "value": 600,
+    "question": "How many legs does a dog have?",
+    "answer": "4",
+    "id": "counting-600"
+  },
+  {
+    "category": "Counting",
+    "value": 800,
+    "question": "If you have 1 cookie and I give you 1 more, how many do you have?",
+    "answer": "2",
+    "id": "counting-800"
+  },
+  {
+    "category": "Counting",
+    "value": 1000,
+    "question": "How many toes do you have in total (on both feet)?",
+    "answer": "10",
+    "id": "counting-1000"
+  },
+  {
+    "category": "Sounds",
+    "value": 200,
+    "question": "What animal says 'Moo'?",
+    "answer": "Cow",
+    "id": "sounds-200"
+  },
+  {
+    "category": "Sounds",
+    "value": 400,
+    "question": "What animal says 'Meow'?",
+    "answer": "Cat",
+    "id": "sounds-400"
+  },
+  {
+    "category": "Sounds",
+    "value": 600,
+    "question": "What animal says 'Quack'?",
+    "answer": "Duck",
+    "id": "sounds-600"
+  },
+  {
+    "category": "Sounds",
+    "value": 800,
+    "question": "What animal says 'Oink'?",
+    "answer": "Pig",
+    "id": "sounds-800"
+  },
+  {
+    "category": "Sounds",
+    "value": 1000,
+    "question": "What transportation makes a 'Choo Choo' sound?",
+    "answer": "Train",
+    "id": "sounds-1000"
+  },
+  {
+    "category": "My Body",
+    "value": 200,
+    "question": "What do you use to see things?",
+    "answer": "Eyes",
+    "id": "body-200"
+  },
+  {
+    "category": "My Body",
+    "value": 400,
+    "question": "What do you use to smell things?",
+    "answer": "Nose",
+    "id": "body-400"
+  },
+  {
+    "category": "My Body",
+    "value": 600,
+    "question": "What do you brush twice a day to keep them white?",
+    "answer": "Teeth",
+    "id": "body-600"
+  },
+  {
+    "category": "My Body",
+    "value": 800,
+    "question": "What do you put shoes on?",
+    "answer": "Feet",
+    "id": "body-800"
+  },
+  {
+    "category": "My Body",
+    "value": 1000,
+    "question": "Where does your food go after you swallow it?",
+    "answer": "Tummy (or Stomach)",
+    "id": "body-1000"
+  }
+]

@@ -1,0 +1,227 @@
+[
+    {
+        "id": "tt-cb-200",
+        "category": "Candy Bars",
+        "value": 200,
+        "question": "This chocolate bar is named after our galaxy.",
+        "answer": "Milky Way",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/8/87/Milky_Way_bar_wrapper_2010.jpg"
+    },
+    {
+        "id": "tt-cb-400",
+        "category": "Candy Bars",
+        "value": 400,
+        "question": "Two wafers covered in chocolate that you can 'break' apart.",
+        "answer": "Kit Kat",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kit_Kat_senses.jpg"
+    },
+    {
+        "id": "tt-cb-600",
+        "category": "Candy Bars",
+        "value": 600,
+        "question": "This bar is packed with peanuts, caramel, and nougat.",
+        "answer": "Snickers",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Snickers-broken.png"
+    },
+    {
+        "id": "tt-cb-800",
+        "category": "Candy Bars",
+        "value": 800,
+        "question": "Not a bar, but these colorful chocolate buttons melt in your mouth, not in your hand.",
+        "answer": "M&Ms",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1581798459219-318e76aecc7b?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-cb-1000",
+        "category": "Candy Bars",
+        "value": 1000,
+        "question": "This famous cup combines chocolate and peanut butter.",
+        "answer": "Reese's Peanut Butter Cup",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Reeses-Peanut-Butter-Cups-Wrapper-Small.jpg"
+    },
+    {
+        "id": "tt-fv-200",
+        "category": "Fruits & Veggies",
+        "value": 200,
+        "question": "Though often used in salads, this red food is scientifically a fruit.",
+        "answer": "Tomato",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-fv-400",
+        "category": "Fruits & Veggies",
+        "value": 400,
+        "question": "This long, orange root vegetable is said to be good for your eyes.",
+        "answer": "Carrot",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-fv-600",
+        "category": "Fruits & Veggies",
+        "value": 600,
+        "question": "Popeye the Sailor Man eats this green leafy vegetable to get strong.",
+        "answer": "Spinach",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-fv-800",
+        "category": "Fruits & Veggies",
+        "value": 800,
+        "question": "Monkeys love this yellow fruit, which grows in bunches.",
+        "answer": "Banana",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-fv-1000",
+        "category": "Fruits & Veggies",
+        "value": 1000,
+        "question": "An old saying goes, 'One of these a day keeps the doctor away.'",
+        "answer": "Apple",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-bt-200",
+        "category": "Breakfast Time",
+        "value": 200,
+        "question": "This grain is boiled in water or milk to make oatmeal.",
+        "answer": "Oats",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1517093734098-de139452b411?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-bt-400",
+        "category": "Breakfast Time",
+        "value": 400,
+        "question": "These flat, round cakes are often stacked and covered in syrup.",
+        "answer": "Pancakes",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-bt-600",
+        "category": "Breakfast Time",
+        "value": 600,
+        "question": "Which animal lays the eggs we often eat for breakfast?",
+        "answer": "Chicken",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1598512752271-33f913a5af13?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-bt-800",
+        "category": "Breakfast Time",
+        "value": 800,
+        "question": "This crispy meat strips often served with eggs comes from a pig.",
+        "answer": "Bacon",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1606851094655-b2593a9af63f?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-bt-1000",
+        "category": "Breakfast Time",
+        "value": 1000,
+        "question": "This breakfast favorite has a hole in the middle and can be glazed or sprinkled.",
+        "answer": "Donut",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1551024601-5629436bb5c5?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-ff-200",
+        "category": "Fast Food Favorites",
+        "value": 200,
+        "question": "Identify this restaurant by its Golden Arches.",
+        "answer": "McDonald's",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1603064752734-4c48eff53d05?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-ff-400",
+        "category": "Fast Food Favorites",
+        "value": 400,
+        "question": "This restaurant's logo features a purple bell.",
+        "answer": "Taco Bell",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/b/b3/Taco_Bell_2016.svg"
+    },
+    {
+        "id": "tt-ff-600",
+        "category": "Fast Food Favorites",
+        "value": 600,
+        "question": "Known for the Whopper, this place is the 'Home of the King'.",
+        "answer": "Burger King",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Burger_King_logo_%281999%29.svg"
+    },
+    {
+        "id": "tt-ff-800",
+        "category": "Fast Food Favorites",
+        "value": 800,
+        "question": "This pizza place is famous for its 'Red Roof' logo.",
+        "answer": "Pizza Hut",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/d/d2/Pizza_Hut_logo.svg"
+    },
+    {
+        "id": "tt-ff-1000",
+        "category": "Fast Food Favorites",
+        "value": 1000,
+        "question": "This coffee chain's logo features a green two-tailed mermaid.",
+        "answer": "Starbucks",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg"
+    },
+    {
+        "id": "tt-wf-200",
+        "category": "Weird Flavors",
+        "value": 200,
+        "question": "This yellow and white jelly bean tastes like a movie theater snack.",
+        "answer": "Buttered Popcorn",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-wf-400",
+        "category": "Weird Flavors",
+        "value": 400,
+        "question": "It's a popular spice in pumpkin pie, but some people think it's weird in coffee.",
+        "answer": "Cinnamon (or Pumpkin Spice)",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1556687704-5d55b39058b7?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-wf-600",
+        "category": "Weird Flavors",
+        "value": 600,
+        "question": "In the game 'Bean Boozled', the blue bean could be Berry Blue or this bathroom item.",
+        "answer": "Toothpaste",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1559304787-945aa4341065?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-wf-800",
+        "category": "Weird Flavors",
+        "value": 800,
+        "question": "This black jelly bean has a strong flavor that tastes like licorice.",
+        "answer": "Black Licorice",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1575224300306-1b8da36134ec?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "tt-wf-1000",
+        "category": "Weird Flavors",
+        "value": 1000,
+        "question": "In Japan, you can find Kit Kats flavored like this green tea drink.",
+        "answer": "Matcha (Green Tea)",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Matcha_scoop.jpg"
+    }
+]

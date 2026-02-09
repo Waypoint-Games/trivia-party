@@ -1,0 +1,227 @@
+[
+    {
+        "id": "se-ss-200",
+        "category": "The Solar System",
+        "value": 200,
+        "question": "This planet is known as the 'Red Planet' because of its rusty color.",
+        "answer": "Mars",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1614728853913-1e32005e319c?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-ss-400",
+        "category": "The Solar System",
+        "value": 400,
+        "question": "This is the largest planet in our solar system.",
+        "answer": "Jupiter",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-ss-600",
+        "category": "The Solar System",
+        "value": 600,
+        "question": "Famous for its beautiful, wide rings made of ice and rock.",
+        "answer": "Saturn",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1614730341194-75c60740a070?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-ss-800",
+        "category": "The Solar System",
+        "value": 800,
+        "question": "This is the closest planet to the Sun.",
+        "answer": "Mercury",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1614726365723-49cfae9278b1?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-ss-1000",
+        "category": "The Solar System",
+        "value": 1000,
+        "question": "We used to call it the ninth planet, but now it is classified as a 'dwarf planet'.",
+        "answer": "Pluto",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1614314913007-2b4ae8ce32d6?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-dn-200",
+        "category": "Dinosaurs",
+        "value": 200,
+        "question": "Its name means 'King of the Tyrant Lizards' and it had tiny arms.",
+        "answer": "T-Rex (Tyrannosaurus Rex)",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1516478950346-b6b801a6b0c6?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-dn-400",
+        "category": "Dinosaurs",
+        "value": 400,
+        "question": "This plant-eating dinosaur is famous for having three horns on its face.",
+        "answer": "Triceratops",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1566415783457-41848a6058e0?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-dn-600",
+        "category": "Dinosaurs",
+        "value": 600,
+        "question": "This dinosaur had large bony plates along its back and spikes on its tail.",
+        "answer": "Stegosaurus",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1549488497-2995e69e454b?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-dn-800",
+        "category": "Dinosaurs",
+        "value": 800,
+        "question": "These flying reptiles lived alongside dinosaurs but weren't technically dinosaurs themselves.",
+        "answer": "Pterodactyl (Pterosaur)",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/File:Pteranodon_sternbergi.jpg"
+    },
+    {
+        "id": "se-dn-1000",
+        "category": "Dinosaurs",
+        "value": 1000,
+        "question": "One of the largest land animals ever, this dinosaur had an incredibly long neck to reach tall trees.",
+        "answer": "Brachiosaurus",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1525852936785-520e5e011680?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-hb-200",
+        "category": "The Human Body",
+        "value": 200,
+        "question": "This muscle in your chest pumps blood to the rest of your body.",
+        "answer": "Heart",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1530210124550-912dc1381cb8?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-hb-400",
+        "category": "The Human Body",
+        "value": 400,
+        "question": "How many teeth does an adult human usually have?",
+        "answer": "32",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-hb-600",
+        "category": "The Human Body",
+        "value": 600,
+        "question": "These bones form a cage to protect your heart and lungs.",
+        "answer": "Ribs",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/File:Rib_cage_frontal.png"
+    },
+    {
+        "id": "se-hb-800",
+        "category": "The Human Body",
+        "value": 800,
+        "question": "This is the largest organ of the human body, covering the entire outside.",
+        "answer": "Skin",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-hb-1000",
+        "category": "The Human Body",
+        "value": 1000,
+        "question": "This is the hard shell that protects your brain.",
+        "answer": "Skull (Cranium)",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-ww-200",
+        "category": "Weather Watch",
+        "value": 200,
+        "question": "What is water that falls from clouds in drops called?",
+        "answer": "Rain",
+        "mediaType": "video",
+        "mediaUrl": "http://www.youtube.com/watch?v=eTeD8DAta4c"
+    },
+    {
+        "id": "se-ww-400",
+        "category": "Weather Watch",
+        "value": 400,
+        "question": "This loud sound usually comes after a flash of lightning.",
+        "answer": "Thunder",
+        "mediaType": "video",
+        "mediaUrl": "http://www.youtube.com/watch?v=T-BOPr7NXME"
+    },
+    {
+        "id": "se-ww-600",
+        "category": "Weather Watch",
+        "value": 600,
+        "question": "This large, spinning storm forms over the ocean and has an 'eye' in the center.",
+        "answer": "Hurricane",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1569428034239-f9565e32e224?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-ww-800",
+        "category": "Weather Watch",
+        "value": 800,
+        "question": "This tool is used to measure the temperature outside.",
+        "answer": "Thermometer",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1584269600464-3706b29d2901?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-ww-1000",
+        "category": "Weather Watch",
+        "value": 1000,
+        "question": "This type of cloud is fluffy and white, looking like a cotton ball.",
+        "answer": "Cumulus",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1595867865334-a2936e790bbd?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-sm-200",
+        "category": "States of Matter",
+        "value": 200,
+        "question": "The water you drink in a glass is in this state of matter.",
+        "answer": "Liquid",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-sm-400",
+        "category": "States of Matter",
+        "value": 400,
+        "question": "When water freezes, it turns into ice, which is this state of matter.",
+        "answer": "Solid",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1483664852095-d6cc6870705d?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-sm-600",
+        "category": "States of Matter",
+        "value": 600,
+        "question": "The air inside a balloon is this state of matter.",
+        "answer": "Gas",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1533591380313-2d585485f269?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-sm-800",
+        "category": "States of Matter",
+        "value": 800,
+        "question": "When you boil water, it turns into steam, which is a gas also known as this.",
+        "answer": "Water Vapor",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1504386106331-3e4e71712b38?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "se-sm-1000",
+        "category": "States of Matter",
+        "value": 1000,
+        "question": "Matter that has a fixed shape and volume is called this.",
+        "answer": "Solid",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1621252179027-94459d27d3ee?auto=format&fit=crop&q=80"
+    }
+]

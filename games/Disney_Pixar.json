@@ -1,0 +1,227 @@
+[
+    {
+        "id": "dp-nc-200",
+        "category": "Name That Character",
+        "value": 200,
+        "question": "He likes warm hugs! Name this frozen friend.",
+        "answer": "Olaf",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/File:Olaf_the_Snowman.jpg"
+    },
+    {
+        "id": "dp-nc-400",
+        "category": "Name That Character",
+        "value": 400,
+        "question": "Name the crab who tries to convince Ariel that life is better 'Under the Sea'.",
+        "answer": "Sebastian",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/a/a6/Sebastian_the_Crab.jpg"
+    },
+    {
+        "id": "dp-nc-600",
+        "category": "Name That Character",
+        "value": 600,
+        "question": "This sassy little fairy is Peter Pan's sidekick.",
+        "answer": "Tinker Bell",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/8/86/Tinker_Bell_Disney.jpg"
+    },
+    {
+        "id": "dp-nc-800",
+        "category": "Name That Character",
+        "value": 800,
+        "question": "What is the name of the blue tang fish who suffers from short-term memory loss?",
+        "answer": "Dory",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/a/cc/Dory_Pixar.png"
+    },
+    {
+        "id": "dp-nc-1000",
+        "category": "Name That Character",
+        "value": 1000,
+        "question": "This chameleon is Rapunzel's best friend in Tangled.",
+        "answer": "Pascal",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/3/30/Pascal_Tangled.png"
+    },
+    {
+        "id": "dp-fl-200",
+        "category": "Finish the Lyric",
+        "value": 200,
+        "question": "Complete the line: 'Let it go, let it go, can't...'",
+        "answer": "...hold it back anymore",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=Dr57W6R1qVE"
+    },
+    {
+        "id": "dp-fl-400",
+        "category": "Finish the Lyric",
+        "value": 400,
+        "question": "From The Lion King: 'It means no worries for the rest of your days...'",
+        "answer": "Hakuna Matata",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=cKUJX9F6ybQ"
+    },
+    {
+        "id": "dp-fl-600",
+        "category": "Finish the Lyric",
+        "value": 600,
+        "question": "From Aladdin: 'I can show you the world, shining, shimmering...'",
+        "answer": "...splendid",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=Eq-eQKoE74k"
+    },
+    {
+        "id": "dp-fl-800",
+        "category": "Finish the Lyric",
+        "value": 800,
+        "question": "From Moana: 'See the line where the sky meets the sea? It calls me. And no one knows...'",
+        "answer": "...how far it goes",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=1u85T6kuVms"
+    },
+    {
+        "id": "dp-fl-1000",
+        "category": "Finish the Lyric",
+        "value": 1000,
+        "question": "From Toy Story: 'You've got troubles, and I've got 'em too. There isn't anything...'",
+        "answer": "...I wouldn't do for you",
+        "mediaType": "video",
+        "mediaUrl": "https://www.youtube.com/watch?v=CNi02gxTI1M"
+    },
+    {
+        "id": "dp-hv-200",
+        "category": "Heroes & Villains",
+        "value": 200,
+        "question": "This sea witch tricked Ariel into giving up her voice.",
+        "answer": "Ursula",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/3/36/Ursula_Disney.png"
+    },
+    {
+        "id": "dp-hv-400",
+        "category": "Heroes & Villains",
+        "value": 400,
+        "question": "No one fights like him, no one bites like him! Name this villain from Beauty and the Beast.",
+        "answer": "Gaston",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/3/3d/Gaston_Disney.jpg"
+    },
+    {
+        "id": "dp-hv-600",
+        "category": "Heroes & Villains",
+        "value": 600,
+        "question": "This evil vizier used a snake staff to hypnotize the Sultan in Aladdin.",
+        "answer": "Jafar",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/1/14/Jafar_Disney.jpg"
+    },
+    {
+        "id": "dp-hv-800",
+        "category": "Heroes & Villains",
+        "value": 800,
+        "question": "He killed Mufasa to become King of Pride Rock.",
+        "answer": "Scar",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/9/90/Scar_The_Lion_King.jpg"
+    },
+    {
+        "id": "dp-hv-1000",
+        "category": "Heroes & Villains",
+        "value": 1000,
+        "question": "This 'Mistress of All Evil' cursed Princess Aurora in Sleeping Beauty.",
+        "answer": "Maleficent",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/2/23/Maleficent_Disney.jpg"
+    },
+    {
+        "id": "dp-pp-200",
+        "category": "Pixar Pals",
+        "value": 200,
+        "question": "To infinity and beyond! Identify this Star Command ranger.",
+        "answer": "Buzz Lightyear",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/File:Buzz_Lightyear,_Disneyland.jpg"
+    },
+    {
+        "id": "dp-pp-400",
+        "category": "Pixar Pals",
+        "value": 400,
+        "question": "This cowboy is Andy's favorite toy in the first movie.",
+        "answer": "Woody",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/0/01/Sheriff_Woody.png"
+    },
+    {
+        "id": "dp-pp-600",
+        "category": "Pixar Pals",
+        "value": 600,
+        "question": "This famous race car wants to win the Piston Cup.",
+        "answer": "Lightning McQueen",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/f/f6/Lightning_McQueen.png"
+    },
+    {
+        "id": "dp-pp-800",
+        "category": "Pixar Pals",
+        "value": 800,
+        "question": "This green, one-eyed monster is Sulley's best friend in Monsters, Inc.",
+        "answer": "Mike Wazowski",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/8/8d/Mike_Wazowski.png"
+    },
+    {
+        "id": "dp-pp-1000",
+        "category": "Pixar Pals",
+        "value": 1000,
+        "question": "She is the glowing, happy emotion in charge of Riley's brain in Inside Out.",
+        "answer": "Joy",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/en/8/86/Inside_Out_Joy.png"
+    },
+    {
+        "id": "dp-ml-200",
+        "category": "Movie Locations",
+        "value": 200,
+        "question": "The magical Casita in 'Encanto' is located in the Cocora Valley of this country.",
+        "answer": "Colombia",
+        "mediaType": "image",
+        "mediaUrl": "https://commons.wikimedia.org/wiki/Category:Encanto_(2021)#/media/File:Valle_de_Cocora,_Colombia_03.jpg"
+    },
+    {
+        "id": "dp-ml-400",
+        "category": "Movie Locations",
+        "value": 400,
+        "question": "The movie 'Luca' takes place on the Riviera of this country, famous for pasta.",
+        "answer": "Italy",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cinque_Terre_Monterosso_al_Mare_beach_2009.jpg"
+    },
+    {
+        "id": "dp-ml-600",
+        "category": "Movie Locations",
+        "value": 600,
+        "question": "Miguel travels to the Land of the Dead in 'Coco', inspired by the culture of this country.",
+        "answer": "Mexico",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Day_of_the_Dead_04.jpg"
+    },
+    {
+        "id": "dp-ml-800",
+        "category": "Movie Locations",
+        "value": 800,
+        "question": "Remy the rat dreams of becoming a chef in this city.",
+        "answer": "Paris",
+        "mediaType": "image",
+        "mediaUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80"
+    },
+    {
+        "id": "dp-ml-1000",
+        "category": "Movie Locations",
+        "value": 1000,
+        "question": "Elsa and Anna are the princesses of this fictional kingdom.",
+        "answer": "Arendelle",
+        "mediaType": "image",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/N%C3%A6r%C3%B8yfjord_2013_June.jpg"
+    }
+]

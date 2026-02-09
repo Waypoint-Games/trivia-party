@@ -1,0 +1,212 @@
+[
+    {
+        "category": "History",
+        "value": 200,
+        "question": "Who was the first president of the United States?",
+        "answer": "George Washington",
+        "id": "hist-200"
+    },
+    {
+        "category": "History",
+        "value": 400,
+        "question": "Which country built the Pyramids?",
+        "answer": "Egypt",
+        "id": "hist-400"
+    },
+    {
+        "category": "History",
+        "value": 600,
+        "question": "What ship sank in 1912 after hitting an iceberg?",
+        "answer": "Titanic",
+        "id": "hist-600"
+    },
+    {
+        "category": "History",
+        "value": 800,
+        "question": "Who was the famous 'Queen of the Nile'?",
+        "answer": "Cleopatra",
+        "id": "hist-800"
+    },
+    {
+        "category": "History",
+        "value": 1000,
+        "question": "In which year did man first land on the moon?",
+        "answer": "1969",
+        "id": "hist-1000"
+    },
+    {
+        "category": "Inventions",
+        "value": 200,
+        "question": "Who invented the light bulb?",
+        "answer": "Thomas Edison",
+        "id": "inv-200"
+    },
+    {
+        "category": "Inventions",
+        "value": 400,
+        "question": "What did Alexander Graham Bell invent?",
+        "answer": "Telephone",
+        "id": "inv-400"
+    },
+    {
+        "category": "Inventions",
+        "value": 600,
+        "question": "Which brothers were the first to fly an airplane?",
+        "answer": "Wright Brothers",
+        "id": "inv-600"
+    },
+    {
+        "category": "Inventions",
+        "value": 800,
+        "question": "What was invented by Johannes Gutenberg to print books?",
+        "answer": "Printing Press",
+        "id": "inv-800"
+    },
+    {
+        "category": "Inventions",
+        "value": 1000,
+        "question": "What year was the first iPhone released?",
+        "answer": "2007",
+        "id": "inv-1000"
+    },
+    {
+        "category": "Dinosaurs",
+        "value": 200,
+        "question": "Which dinosaur had a name meaning 'Tyrant Lizard King'?",
+        "answer": "T-Rex",
+        "id": "dino-200"
+    },
+    {
+        "category": "Dinosaurs",
+        "value": 400,
+        "question": "Which dinosaur had three horns on its head?",
+        "answer": "Triceratops",
+        "id": "dino-400"
+    },
+    {
+        "category": "Dinosaurs",
+        "value": 600,
+        "question": "Were dinosaurs alive during the Ice Age?",
+        "answer": "No",
+        "id": "dino-600"
+    },
+    {
+        "category": "Dinosaurs",
+        "value": 800,
+        "question": "What is the study of fossils called?",
+        "answer": "Paleontology",
+        "id": "dino-800"
+    },
+    {
+        "category": "Dinosaurs",
+        "value": 1000,
+        "question": "How many millions of years ago did dinosaurs go extinct?",
+        "answer": "66 Million",
+        "id": "dino-1000"
+    },
+    {
+        "category": "Famous People",
+        "value": 200,
+        "question": "Who was the first woman to fly solo across the Atlantic?",
+        "answer": "Amelia Earhart",
+        "id": "people-200"
+    },
+    {
+        "category": "Famous People",
+        "value": 400,
+        "question": "Who was the famous civil rights leader who had a 'dream'?",
+        "answer": "Martin Luther King Jr.",
+        "id": "people-400"
+    },
+    {
+        "category": "Famous People",
+        "value": 600,
+        "question": "Which scientist discovered gravity after an apple fell on his head?",
+        "answer": "Isaac Newton",
+        "id": "people-600"
+    },
+    {
+        "category": "Famous People",
+        "value": 800,
+        "question": "Who wrote the play 'Romeo and Juliet'?",
+        "answer": "William Shakespeare",
+        "id": "people-800"
+    },
+    {
+        "category": "Famous People",
+        "value": 1000,
+        "question": "Who painted the Mona Lisa?",
+        "answer": "Leonardo da Vinci",
+        "id": "people-1000"
+    },
+    {
+        "category": "Castles",
+        "value": 200,
+        "question": "What is the deep water-filled ditch around a castle called?",
+        "answer": "Moat",
+        "id": "castle-200"
+    },
+    {
+        "category": "Castles",
+        "value": 400,
+        "question": "What was the main purpose of a castle?",
+        "answer": "Defense / Protection",
+        "id": "castle-400"
+    },
+    {
+        "category": "Castles",
+        "value": 600,
+        "question": "Who usually lived in a castle?",
+        "answer": "Kings, Queens, Knights",
+        "id": "castle-600"
+    },
+    {
+        "category": "Castles",
+        "value": 800,
+        "question": "What is the heavy gate that slides down to close a castle entrance?",
+        "answer": "Portcullis",
+        "id": "castle-800"
+    },
+    {
+        "category": "Castles",
+        "value": 1000,
+        "question": "Which country has the famous Neuschwanstein Castle?",
+        "answer": "Germany",
+        "id": "castle-1000"
+    },
+    {
+        "category": "Explorers",
+        "value": 200,
+        "question": "Who 'discovered' America in 1492?",
+        "answer": "Christopher Columbus",
+        "id": "exp-200"
+    },
+    {
+        "category": "Explorers",
+        "value": 400,
+        "question": "Which explorer reached the South Pole first?",
+        "answer": "Roald Amundsen",
+        "id": "exp-400"
+    },
+    {
+        "category": "Explorers",
+        "value": 600,
+        "question": "Who was the first person to circumnavigate the globe?",
+        "answer": "Ferdinand Magellan",
+        "id": "exp-600"
+    },
+    {
+        "category": "Explorers",
+        "value": 800,
+        "question": "Which Viking is said to have reached North America before Columbus?",
+        "answer": "Leif Erikson",
+        "id": "exp-800"
+    },
+    {
+        "category": "Explorers",
+        "value": 1000,
+        "question": "Who was the first European to reach India by sea?",
+        "answer": "Vasco da Gama",
+        "id": "exp-1000"
+    }
+]
